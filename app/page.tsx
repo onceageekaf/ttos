@@ -10,6 +10,17 @@ export const metadata: Metadata = {
     description:
       "How AI-powered infrastructure can plug the leaks in the global innovation pipeline and ensure that breakthrough research reaches the people who need it most.",
     type: "article",
+    siteName: "ttOS",
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "In Pursuit of a Perfect TTO | ttOS",
+    description:
+      "How AI-powered infrastructure can plug the leaks in the global innovation pipeline and ensure that breakthrough research reaches the people who need it most.",
+  },
+  robots: {
+    index: true,
+    follow: true,
   },
 }
 
@@ -90,7 +101,7 @@ const regions = [
   },
   {
     name: "Asia-Pacific",
-    country: "jp" as const,
+    country: "ap" as const,
     subtitle: "Rapidly growing",
     percentage: 35,
     stat: "China now leads in research output",
@@ -100,7 +111,7 @@ const regions = [
   },
   {
     name: "Global South",
-    country: "ca" as const,
+    country: "gs" as const,
     subtitle: "Critical gap",
     percentage: 15,
     description: "Minimal TTO infrastructure",
