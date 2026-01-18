@@ -536,7 +536,7 @@ export default function GlobalPaperStandalonePage() {
         <section className="mb-16">
           <div className="flex items-center gap-3 mb-6 flex-wrap">
             <span className="font-mono text-sm text-neutral-400 whitespace-nowrap">[ 06 ]</span>
-            <h2 className="text-2xl font-medium tracking-tight text-neutral-900">The Opportunity for Partners</h2>
+            <h2 className="text-2xl font-medium tracking-tight text-neutral-900">Partnerships</h2>
           </div>
           <div className="space-y-6">
             <div className="bg-neutral-50 border border-neutral-200 rounded-xl p-8">
