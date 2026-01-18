@@ -1,5 +1,6 @@
 import type { Metadata } from "next"
 import CountryFlag from "@/components/elements/CountryFlag"
+import ContactUsButton from "@/components/elements/ContactUsButton"
 
 export const metadata: Metadata = {
   title: "In Pursuit of a Perfect TTO | ttOS",
@@ -564,9 +565,10 @@ export default function GlobalPaperStandalonePage() {
                 We can build the infrastructure that transforms the global innovation pipeline from a system of loss to
                 a system of abundance.
               </p>
-              <p className="text-sm text-neutral-400">
+              <p className="text-sm text-neutral-400 mb-6">
                 Contact us to discuss partnership opportunities and learn more about our work.
               </p>
+              <ContactUsButton />
             </div>
           </div>
         </section>
