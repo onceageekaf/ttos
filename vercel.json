@@ -1,8 +1,6 @@
 {
   "rewrites": [
-    {
-      "source": "/uniquest",
-      "destination": "https://uniquest-psi.vercel.app"
-    }
+    { "source": "/uniquest", "destination": "https://uniquest-psi.vercel.app" },
+    { "source": "/uniquest/:path*", "destination": "https://uniquest-psi.vercel.app/:path*" }
   ]
 }
