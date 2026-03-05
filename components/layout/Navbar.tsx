@@ -353,7 +353,7 @@ export default function Navbar() {
                     <DialogDescription className="text-sm text-muted-foreground text-left">
                       Join the waitlist to get early access.
                       <br />
-                      Launching Feb 18, 2026.
+                      
                     </DialogDescription>
                     <div className="w-full space-y-3">
                       <div className="relative">
